@@ -1,0 +1,271 @@
+/*===========================================================
+ Custom Variable
+============================================================*/
+:root {
+    /* Hamber menu icon style */
+    --hamWidth: 40px;
+    --hamHeight: 4px;
+    --hamMargin: 6px;
+    /* summation of --hamMargin adn --hamHeight */
+    --hamTranslate: 10px;
+    /* summation of --hamMargin adn --hamHeight */
+    --hamTranslate3: -10px;
+    --hamBg: #4078f6;
+    --preloaderBg: #4078f6;
+
+}
+
+
+/*===========================================================
+ Common CSS
+============================================================*/
+
+body {
+    font-size: 18px;
+    font-family: 'Lato', Verdana, Arial, Sans-Serif;
+    line-height: 1.7;
+    font-weight: 400;
+    color: #020100;
+    letter-spacing: normal;
+    overflow: hidden;
+}
+
+ul {
+    padding: 0;
+    margin: 0;
+}
+
+
+li,
+li:hover,
+a:hover,
+.btn,
+.btn:hover {
+    transition: all .3s ease;
+}
+
+a {
+  color: #4078f6;
+}
+
+a:hover {
+    text-decoration: none !important;
+
+    color: #71f078;
+}
+
+*:active,
+*:focus {
+    outline: none;
+    border: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+img.lazy {
+    background-image: url('../img/loading.gif');
+    background-repeat: no-repeat;
+    background-position: 50% 50%;
+    background-size: 50px auto;
+    height: auto;
+}
+
+strong {
+    font-weight: 700;
+}
+
+u {
+    border-bottom: 1px solid #fff;
+    line-height: 1;
+    text-decoration: unset;
+}
+
+.cboth {
+    overflow: hidden;
+    clear: both;
+}
+
+.left {
+    float: left;
+}
+
+.right {
+    float: right;
+}
+
+button {
+    background-color: transparent;
+    border: 0;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+}
+
+button:active,
+button:focus {
+    outline: 0;
+    outline: 0;
+}
+
+
+/*===========================================================
+ Placeholder Style
+============================================================*/
+
+::-webkit-input-placeholder {
+    color: #6c6c6c;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 30px;
+    letter-spacing: 0.39px;
+}
+
+:-moz-placeholder {
+    color: #6c6c6c;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 30px;
+    letter-spacing: 0.39px;
+}
+
+::-moz-placeholder {
+    color: #6c6c6c;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 30px;
+    letter-spacing: 0.39px;
+}
+
+:-ms-input-placeholder {
+    color: #6c6c6c;
+    font-size: 14px;
+    font-weight: 300;
+    line-height: 30px;
+    letter-spacing: 0.39px;
+}
+
+
+
+/*===========================================================
+ Scroll To Top
+============================================================*/
+
+.go-top {
+    bottom: 15px;
+    display: none;
+    position: fixed;
+    right: 15px;
+    z-index: 999;
+}
+
+.go-top img {
+    width: 35px;
+}
+
+.go-top span {
+    /*background-color: #4285F4;*/
+    color: rgba(255, 255, 255, .6);
+    cursor: pointer;
+    float: right;
+    font-weight: 400;
+    line-height: 22px;
+    padding: 5px 10px;
+}
+
+.go-top span:hover {
+    color: #fff;
+}
+
+
+/*===========================================================
+Loader
+===========================================================*/
+
+.preloader {
+    width: 100vw;
+    height: 100vh;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: #020100;
+    z-index: 99999999
+}
+
+.spinner {
+    width: 80px;
+    height: 80px;
+    border: 2px solid #f3f3f3;
+    border-top: 3px solid #58b8cb;
+    border-radius: 100%;
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    -webkit-animation: 1s infinite spin;
+    animation: 1s infinite spin
+}
+
+@-webkit-keyframes spin {
+    from {
+        transform: rotate(0)
+    }
+
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+@keyframes spin {
+    from {
+        transform: rotate(0)
+    }
+
+    to {
+        transform: rotate(360deg)
+    }
+}
+
+#loading-msg {
+    width: 100%;
+    position: absolute;
+    left: 0;
+    bottom: 25px;
+    text-align: center;
+    color: #333;
+    font-size: .8em
+}
+
+/*===========================================================
+
+===========================================================*/
+p,
+li {
+    font-weight: normal;
+    line-height: 1.5;
+    color: #020100;
+}
+
+h3 {
+    font-size: 1.7rem;
+}
+
+.bttn,
+h5 {
+    font-size: 16px;
+}
+
+h6 {
+    font-size: 14px;
+}

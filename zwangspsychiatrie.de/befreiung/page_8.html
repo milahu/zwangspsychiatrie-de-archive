@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="de">
+
+<head>
+	<title>Aus der Psychiatrie befreien</title>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body style="background-color:#eaeaea">
+
+	<h1 align="center">Du bist eingesperrt in einer Geschlossenen Station... schlecht gelaufen...</h1>
+
+	<div align="center">
+		<img src="8.gif" alt="Png 8" class="responsive">
+
+	</div>
+
+	<div align="center">
+		<button class="button-50" role="button" onclick="openPopup()">▼ Erfahre Mehr</button>
+		<div class="responsive3">
+		<div class="popup" id="popup">
+			<br>
+			- Eine <b>Zwangseinweisung bedeutet nicht automatisch Zwangsbehandlung</b>. Dafür ist ein <b>separater richterlicher Beschluss</b> nötig, gestützt auf ein <b>psychiatrisches Gutachten</b> und eine <b>Anhörung mit eigenem Anwalt.</b><br>
+ → <b>Tipp:</b>Immer schweigen, damit das Gutachten später besser angefochten werden kann.<br>
+ → <b>Verfahrenspfleger ablehnen</b>, auf eigenen Anwalt bestehen.<br>
+
+
+- Ohne richterlichen Beschluss darf keine Behandlung (z.B. Medikamente, Spritzen) <b>gegen den Willen</b> erfolgen.<br>
+
+
+- Es besteht die Gefahr, nach der Psychiatrisierung <b>entmündigt</b> zu werden (rechtliche Betreuung), wenn jemand vor Gericht behauptet, man sei nicht entscheidungs- bzw. einwilligungsfähig.<br>
+ → Diese Betreuung erlaubt unter Umständen auch <b>Zwangsbehandlungen</b>, wenn der Betreuer und ein Arzt das wollen.<br>
+- Auch <b>ambulante Zwangsbehandlung</b> (also nicht in der Klinik, sondern z.B. im Heim) soll <b>ohne Zustimmung</b> möglich werden. Gesetze dazu sind bereits in Arbeit.<br>
+
+- <b>Schutz durch Vorsorge:</b><br>
+
+&nbsp;&nbsp;1) Eine <b>PatVerfü® (Patientenverfügung gegen Zwang)</b> hilft, Zwangsmaßnahmen zu verhindern – sie muss beachtet werden, sollte aber immer sofort vorgelegt werden.<br>
+
+
+&nbsp;&nbsp;2) Eine <b>Vorsorgevollmacht</b> (möglichst im <b>Vorsorgeregister</b> der Bundesnotarkammer eingetragen) verhindert, dass eine rechtliche Betreuung überhaupt angeordnet werden darf.<br>
+ → Damit behält man selbst die Kontrolle.<br>
+
+
+- Nach der Entlassung kann sich der <b>Sozialpsychiatrische Dienst (SpD)</b> ungefragt melden.<br>
+ → Um das zu verhindern: PatVerfü® erstellen und dem SpD zusenden.<br>
+ → Kontaktversuche ignorieren oder ablehnen – wie unerwünschte Werbung.<br>
+ → Nützliche Tipps unter: <a href="https://www.antipsychiatrie.de/io_07/weglauffibel.htm" target="_blank"><font color="#000000"> Weglauffibel</a><br>
+
+
+- Wird beim Verlassen der Klinik ein Arztbesuch „vorgeschrieben“, muss man das nicht befolgen.<br>
+ → Falls man hingeht: Schreiben zur <b>ärztlichen Schweigepflicht</b> vorbereiten (siehe Weglauffibel).<br>
+
+
+- Bei Missachtung der eigenen Rechte kann ggf. eine <b>Strafanzeige</b> gestellt werden.
+
+            </p>
+
+            <button type="button"  onclick="closePopup()">Zurück</button>
+
+		</div>
+	</div>
+	<a href="page_9.html"><button class="button-40" role="button">Zwangsbehandlung</button></a>
+	<a href="page_13.html"><button class="button-40" role="button">Flucht</button></a>
+		
+	</div>
+
+
+
+<script>
+	let popup = document.getElementById("popup");
+
+	function openPopup(){
+		popup.classList.add("open-popup");
+	}
+	function closePopup(){
+		popup.classList.remove("open-popup");
+	}
+</script>
+
+
+
+
+
+</body>
+
+</html>

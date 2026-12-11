@@ -1,0 +1,68 @@
+$ = jQuery;
+
+$(document).ready(function () {
+    'use strict';
+    $('.preloader').fadeOut('100');
+    $('body').css('overflow', 'inherit');
+})
+$(document).ready(function () {
+    'use strict';
+    // Scroll To Top
+    $('body').prepend('<div class="go-top"><span id="top"><img src="' + window.location.origin + '/wp-content/themes/wbtheme/assets/img/scroll-to-top.svg" alt="top" /></span></div>');
+
+    $(window).scroll(function () {
+        if ($(window).scrollTop() > 500) {
+            $('.go-top').fadeIn(600);
+        } else {
+            $('.go-top').fadeOut(600);
+        }
+    });
+    $('#top').click(function () {
+        $('html, body').animate({
+            scrollTop: 0
+        }, 800);
+        return false;
+    });
+
+    $('.menu-left li').on('click', function () {
+        $(this).addClass('active').siblings().removeClass('active');
+    });
+
+    // Slide out menu
+
+    var slideout = new Slideout({
+        'panel': document.getElementById('main'),
+        'menu': document.getElementById('menu'),
+        'padding': 256,
+        'tolerance': 70
+    });
+    document.querySelector('.js-slideout-toggle').addEventListener('click', function () {
+        slideout.toggle()
+    });
+    slideout.on('beforeopen', function () {
+        $('.slideoutJSPanel').removeAttr('data-slideout-ignore', !1)
+    });
+    slideout.on('beforeclose', function () {
+        $('.slideoutJSPanel').attr('data-slideout-ignore', !0)
+    })
+
+    // mobile dropdown
+    $('.dropdown > a').click(function (e) {
+        e.preventDefault();
+        $(this).parent(".dropdown").children('.dropdown-menu').slideToggle().toggleClass('active');
+    });
+
+    $('.slider-area').slick({
+        fade: true,
+        arrows: false,
+        slidesToShow: 1,
+        slidesToScroll: 1,
+        dots: true,
+
+    });
+    $(".switch-lang").click(function () {
+        $(".lang-dropdown").toggleClass("active");
+    });
+
+
+});

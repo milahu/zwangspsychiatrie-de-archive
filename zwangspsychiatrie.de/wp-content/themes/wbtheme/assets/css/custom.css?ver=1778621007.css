@@ -1,0 +1,219 @@
+:root {
+	--wpforms-button-background-color: #4078f6 !important;
+}
+
+.main-content h1,
+.main-content h2,
+.main-content h3,
+.main-content h4,
+.main-content h5,
+.main-content h6,
+.main-content p,
+.main-content ul li,
+.main-content ol li {
+  margin-bottom: 10px;
+}
+
+.main-content * + h1,
+.main-content * + h2,
+.main-content * + h3,
+.main-content * + h4,
+.main-content * + h5,
+.main-content * + h6 {
+  margin-top: 35px;
+}
+
+body.single .main-content img.attachment-post-thumbnail + h1 {
+  margin-top: 0;
+}
+
+body.single .main-content div.content-meta {
+  margin-bottom: 35px;
+}
+
+body.single .main-content img.attachment-post-thumbnail + h1 + div.content-meta + * {
+  clear: both;
+}
+
+.main-content ul,
+.main-content ol {
+  padding-left: 30px;
+}
+
+.main-content ul + *,
+.main-content ol + * {
+  margin-top: 35px;
+}
+
+.posts-pagination {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  justify-content: space-between;
+}
+
+.posts-pagination * {
+  background: #4078f6;
+  color: #fff;
+
+  padding: 5px 10px;
+  text-decoration: none;
+}
+
+.posts-pagination *:hover {
+  background: #fff;
+  color: #4078f6;
+}
+
+.posts-pagination *:not(.prev):not(.next) {
+  width: 40px;
+  height: 40px;
+  text-align: center;
+}
+
+.posts-pagination span,
+.posts-pagination span:hover {
+  background: #fff;
+  color: #4078f6;
+}
+
+hr {
+  background-color: #020100;
+  margin: 20px 0;
+}
+
+hr + * {
+  margin-top: 0 !important;
+}
+
+.header-title a {
+  text-decoration: none !important;
+}
+
+.header-title a:hover {
+  color: #4078f6 !important;
+}
+
+.menu-item-gtranslate > div {
+  position: relative !important;
+}
+
+.menu-item-gtranslate > div .gt_option {
+  position: absolute !important;
+}
+
+.custom-logo-link img {
+	width: 600px;
+	height: auto;
+}
+
+img.alignleft,
+.wp-caption.alignleft {
+  float: left;
+  margin-right: 20px;
+  margin-bottom: 20px;
+}
+
+img.alignright,
+.wp-caption.alignright {
+  float: right;
+  margin-left: 20px;
+  margin-bottom: 20px;
+}
+
+table tr {
+  margin-bottom: 10px;
+}
+
+table td {
+  vertical-align: baseline;
+}
+
+.fbox-trenner {
+  margin-bottom: 35px;
+  border-bottom: 1px solid #020100;
+  padding-bottom: 35px;
+}
+
+.gt_switcher.notranslate .gt_selected > a:after {
+  top: calc(50% - 12px);
+}
+
+a:not([href^="https://zwangspsychiatrie.webdesign-berlin.de"]):not([href^="https://www.zwangspsychiatrie.de"]):not(.nturl):after {
+  content: "";
+  width: 11px;
+  height: 11px;
+  margin-left: 4px;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='currentColor' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M8.636 3.5a.5.5 0 0 0-.5-.5H1.5A1.5 1.5 0 0 0 0 4.5v10A1.5 1.5 0 0 0 1.5 16h10a1.5 1.5 0 0 0 1.5-1.5V7.864a.5.5 0 0 0-1 0V14.5a.5.5 0 0 1-.5.5h-10a.5.5 0 0 1-.5-.5v-10a.5.5 0 0 1 .5-.5h6.636a.5.5 0 0 0 .5-.5z'/%3E%3Cpath fill-rule='evenodd' d='M16 .5a.5.5 0 0 0-.5-.5h-5a.5.5 0 0 0 0 1h3.793L6.146 9.146a.5.5 0 1 0 .708.708L15 1.707V5.5a.5.5 0 0 0 1 0v-5z'/%3E%3C/svg%3E");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: contain;
+  display: inline-block;
+}
+
+.custom-logo-link {
+	display: block;
+	margin-bottom: -30px;
+	margin-top: -30px;
+}
+
+.header-top .col-12 > .header-top {
+	align-items: center;
+	display: grid;
+	gap: 20px;
+	grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+}
+
+.header-left-image {
+	grid-column: 1;
+	justify-self: start;
+	min-width: 0;
+	text-align: center;
+}
+
+.header-title {
+	grid-column: 2;
+}
+
+.header-left-image a,
+.header-left-image img {
+	display: block;
+}
+
+.header-left-image a,
+.header-left-image a:hover {
+	text-decoration: none;
+}
+
+.header-left-image img {
+	border: 2px solid #fff;
+	height: auto;
+}
+
+.header-left-image-subline {
+	color: #fff;
+	font-size: 14px;
+	line-height: 1.3;
+	margin-top: 6px;
+	text-align: center;
+}
+
+.header-title a.simulations-spiel {
+	color: #fff !important;
+}
+
+.header-title a.simulations-spiel:hover {
+	color: #89ff7a !important;
+}
+
+.pagination-wrapper.single-content-inner.search-pagination .navigation.pagination {
+	display: block;
+    width: 100%;
+}
+
+.pagination-wrapper.single-content-inner.search-pagination .navigation.pagination .nav-links {
+	display: flex;
+    width: 100%;
+    justify-content: center;
+    gap: 20px;
+}
